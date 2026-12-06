@@ -4,6 +4,7 @@ import type { Newsletter } from "#shared/schemas/newsletter";
 import { NewsletterSchema } from "#shared/schemas/newsletter";
 
 const toast = useToast();
+const formSubmitted = ref(false);
 
 const formState = reactive<Partial<Newsletter>>({
   firstName: "",
@@ -29,11 +30,12 @@ async function onSubmit(event: FormSubmitEvent<Newsletter>) {
     description: "Thank you for signing up!",
     color: "success",
   });
+  formSubmitted.value = true;
 }
 </script>
 
 <template>
-  <div class="signup text-center flex flex-col items-center max-w-2xl mt-12">
+  <div v-if="!formSubmitted" class="signup text-center flex flex-col items-center max-w-2xl mt-12">
     <p class="signup__title">
       Join the list for 2027
     </p>
@@ -74,5 +76,10 @@ async function onSubmit(event: FormSubmitEvent<Newsletter>) {
         Sign up
       </UButton>
     </UForm>
+  </div>
+  <div v-else class="signup text-center flex flex-col items-center max-w-2xl mt-12">
+    <p class="signup__title">
+      Thank you for signing up!
+    </p>
   </div>
 </template>

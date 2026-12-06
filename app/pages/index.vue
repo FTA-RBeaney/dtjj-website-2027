@@ -198,7 +198,7 @@ const letter = computed<Variants>(() =>
           :variants="letters"
           initial="hidden"
           animate="visible"
-          class="mt-2 max-w-4xl text-7xl font-bold tracking-tight text-white uppercase drop-shadow-lg sm:text-8xl lg:text-9xl"
+          class="mt-2 max-w-4xl text-sm md:text-7xl font-bold tracking-tight text-white uppercase drop-shadow-lg sm:text-8xl lg:text-9xl"
         >
           <motion.span
             v-for="(char, i) in TITLE"
@@ -511,11 +511,11 @@ const letter = computed<Variants>(() =>
   position: absolute;
   /* inset: 0 0 auto; */
   display: block;
-  width: 100%;
   height: var(--wave-height);
   fill: var(--color-paper);
   pointer-events: none;
-  width: 100%;
+  width: auto;
+  min-width: 100%;
   left: 0;
   bottom: calc(var(--negative-wave-height) + 10px);
   z-index: 90;
