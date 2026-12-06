@@ -238,7 +238,7 @@ const letter = computed<Variants>(() =>
     </section>
 
     <section class="mx-auto flex min-h-screen max-w-7xl flex-col items-center justify-center px-6 pt-24 text-center sm:pt-24">
-      <h2 class="font-lazy !text-7xl font-bold text-black">
+      <h2 class="font-lazy font-bold text-black">
         30th April - 3rd May 2027
       </h2>
       <p class="font-lazy my-4 text-2xl text-black/80">
