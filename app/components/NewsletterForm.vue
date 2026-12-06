@@ -6,7 +6,7 @@ import { NewsletterSchema } from "#shared/schemas/newsletter";
 const toast = useToast();
 
 const formState = reactive<Partial<Newsletter>>({
-  name: "",
+  firstName: "",
   email: "",
 });
 
@@ -33,7 +33,7 @@ async function onSubmit(event: FormSubmitEvent<Newsletter>) {
 </script>
 
 <template>
-  <div class="signup text-center flex flex-col items-center max-w-2xl mt-24">
+  <div class="signup text-center flex flex-col items-center max-w-2xl mt-12">
     <p class="signup__title">
       Join the list for 2027
     </p>
@@ -47,11 +47,11 @@ async function onSubmit(event: FormSubmitEvent<Newsletter>) {
       @submit="onSubmit"
     >
       <div class="grid gap-4">
-        <UFormField name="name">
-          <label for="newsletter-name">Name</label>
+        <UFormField name="firstName">
+          <label for="newsletter-firstName">Name</label>
           <input
             id="newsletter-name"
-            v-model="formState.name"
+            v-model="formState.firstName"
             type="text"
             autocomplete="name"
           >

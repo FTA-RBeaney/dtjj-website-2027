@@ -47,6 +47,7 @@
 
   /* dtjj: one warm amber-gold accent, the same hue as the admin area's, so the public site and the
      admin read as one brand. No second competing hue — that was what made the ticket card clash. */
+  --color-white: #ffffff;
   --color-paper: #fdf4ee;
   --color-paper-2: #f7e8db;
   --color-paper-3: #f0dcc8;

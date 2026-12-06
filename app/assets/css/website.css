@@ -454,9 +454,6 @@
 }
 /* ---- the sign-up card (was the ticket stub) ---- */
 .signup {
-  background: var(--color-paper-2);
-  border-radius: var(--radius-card);
-  box-shadow: var(--shadow-card);
   padding: var(--space-xl);
   gap: var(--space-lg);
 }
@@ -494,7 +491,7 @@
   padding-inline: var(--space-md);
   border: 1.5px solid var(--color-rule);
   border-radius: var(--radius-input);
-  background: var(--color-paper);
+  background: var(--color-white);
   color: var(--color-ink);
   font: inherit;
   font-size: var(--text-md);
