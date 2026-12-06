@@ -458,12 +458,11 @@
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
   padding: var(--space-xl);
-  display: grid;
   gap: var(--space-lg);
 }
 .signup__title {
   font-family: var(--font-display);
-  font-size: var(--text-section);
+  font-size: var(--text-6xl);
   line-height: 1.05;
   margin: 0;
   text-wrap: balance;
@@ -499,6 +498,7 @@
   color: var(--color-ink);
   font: inherit;
   font-size: var(--text-md);
+  width: 100%;
 }
 .signup input:focus-visible {
   outline: 2px solid var(--color-focus);
@@ -568,7 +568,7 @@
 
 /* ---- page head (secondary pages) ---- */
 .page-head {
-  padding-block: var(--space-2xl) var(--space-xl);
+  padding-block: var(--space-2xl) var(--space-md);
 }
 .page-head h1 {
   font-family: var(--font-display);

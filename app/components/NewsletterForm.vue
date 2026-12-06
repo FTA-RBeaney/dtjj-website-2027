@@ -33,19 +33,20 @@ async function onSubmit(event: FormSubmitEvent<Newsletter>) {
 </script>
 
 <template>
-  <div class="signup">
+  <div class="signup text-center flex flex-col items-center max-w-2xl mt-24">
     <p class="signup__title">
       Join the list for 2027
     </p>
     <p>
-      One email when tickets and the lineup for the next edition are ready. No spam, no selling your details on.
+      Enter your email to receive updates and announcements on the next edition.
     </p>
     <UForm
       :schema="NewsletterSchema"
       :state="formState"
+      class="w-100"
       @submit="onSubmit"
     >
-      <div class="field-row">
+      <div class="grid gap-4">
         <UFormField name="name">
           <label for="newsletter-name">Name</label>
           <input

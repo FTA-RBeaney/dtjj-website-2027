@@ -99,6 +99,10 @@ html:has(.site) {
 }
 .site p {
   text-wrap: pretty;
+
+  &:first-of-type {
+    margin-top: 0;
+  }
 }
 .site p:not([class]) {
   max-width: 65ch;
