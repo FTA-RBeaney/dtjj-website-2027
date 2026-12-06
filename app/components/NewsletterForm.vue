@@ -45,7 +45,7 @@ async function onSubmit(event: FormSubmitEvent<Newsletter>) {
     <UForm
       :schema="NewsletterSchema"
       :state="formState"
-      class="w-100"
+      class="w-100 p-6"
       @submit="onSubmit"
     >
       <div class="grid gap-4">
