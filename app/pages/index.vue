@@ -85,6 +85,7 @@ const TITLE = "WELCOME";
 // const JAZZJAM = "JAZZ JAM";
 
 const reduce = useReducedMotion();
+const playerRef = ref<HTMLElement | null>(null);
 
 // Parent staggers each letter span; child defines the per-letter pop.
 const letters = computed<Variants>(() => ({
@@ -157,6 +158,7 @@ const letter = computed<Variants>(() =>
       </svg>
       <div class="hero__media-wrap" aria-hidden="true">
         <mux-video
+          ref="playerRef"
           src="https://stream.mux.com/dODcKqr7S6C700uLo5fOBZ7MlIgMz01TEmWH02E1mnyVHE.m3u8"
           autoplay
           muted
@@ -166,11 +168,11 @@ const letter = computed<Variants>(() =>
         />
       </div>
 
-      <div class="marquee__scrim" />
+      <div v-if="playerRef?.waiting" class="marquee__scrim" />
 
       <div class="absolute inset-0 z-10 flex flex-col items-center justify-center px-4 text-center">
         <motion.div
-          :initial="reduce ? false : { opacity: 0, y: -28, scale: 0.85 }"
+          :initial="reduce ? false : { scale: 0.85 }"
           :animate="{ opacity: 1, y: 0, scale: 1 }"
           :transition="{ duration: 0.7, ease: [0.34, 1.56, 0.64, 1] }"
         >
