@@ -2,6 +2,7 @@
 const route = useRoute();
 
 const links = [
+  { to: "/", label: "Home" },
   { to: "/vision", label: "Vision" },
   // { to: "/values", label: "Values" },
 ];
@@ -33,6 +34,7 @@ const links = [
         {{ link.label }}
       </NuxtLink>
     </div>
+    <div class="site-nav__spacer" />
     <details class="site-nav__menu">
       <summary class="site-nav__menu-toggle" aria-label="Menu">
         Menu
