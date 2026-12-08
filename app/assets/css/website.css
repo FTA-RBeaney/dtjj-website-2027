@@ -180,6 +180,7 @@
   align-items: center;
   justify-content: center;
   isolation: isolate;
+  max-height: 880px;
 }
 .hero__media-wrap {
   position: absolute;
@@ -221,7 +222,7 @@
 }
 .hero__scroll {
   position: absolute;
-  bottom: var(--space-xl);
+  bottom: var(--space-2xl);
   left: 50%;
   translate: -50% 0;
   z-index: 2;

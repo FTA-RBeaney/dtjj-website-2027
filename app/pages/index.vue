@@ -222,7 +222,7 @@ const letter = computed<Variants>(() =>
       </div>
 
       <motion.div
-        class="absolute inset-x-0 bottom-8 z-10 flex justify-center"
+        class="absolute inset-x-0 bottom-14 z-10 flex justify-center"
         :initial="reduce ? false : { opacity: 0, y: 20 }"
         :animate="{ opacity: 1, y: 0 }"
         :transition="{ duration: 0.8, delay: reduce ? 0 : 1.8 }"
