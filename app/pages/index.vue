@@ -159,7 +159,7 @@ const letter = computed<Variants>(() =>
       <div class="hero__media-wrap" aria-hidden="true">
         <mux-video
           ref="playerRef"
-          src="https://stream.mux.com/dODcKqr7S6C700uLo5fOBZ7MlIgMz01TEmWH02E1mnyVHE.m3u8"
+          src="https://stream.mux.com/9XLrm4K01qcV8rBHkqO1nhRIzD02xRQENS6ezJZV01Jdwk.m3u8"
           autoplay
           muted
           loop
