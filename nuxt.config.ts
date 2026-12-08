@@ -64,4 +64,8 @@ export default defineNuxtConfig({
       },
     },
   },
+
+  ignore: [
+    "pages/admin/**/*",
+  ],
 });

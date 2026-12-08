@@ -4,7 +4,7 @@
 
 import { getAttendeeWithOrders } from "./get-attendee";
 
-export async function syncContactToBrevo({ email }: { email: string }) {
+export async function syncContactToBrevoWithProfileCheck({ email }: { email: string }) {
   const person = await getAttendeeWithOrders(email); // from Drizzle ORM
   if (!person) {
     throw new Error("Attendee not found");
