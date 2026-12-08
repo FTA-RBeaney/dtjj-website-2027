@@ -24,7 +24,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  height: 66px;
+  height: 76px;
   padding-inline: var(--gutter);
   background: color-mix(in oklab, var(--color-paper) 88%, transparent);
   /* border-bottom: var(--rule-hair) solid var(--color-rule); */
@@ -67,8 +67,11 @@
   color: var(--color-accent-hover);
 }
 .site-nav__link[aria-current="page"] {
-  color: var(--color-ink);
+  color: var(--color-white);
   box-shadow: inset 0 -2px 0 0 var(--color-accent);
+  background: var(--color-ink);
+  border-radius: 24px;
+  padding: 0rem 1rem;
 }
 .site-nav__menu {
   display: none;
