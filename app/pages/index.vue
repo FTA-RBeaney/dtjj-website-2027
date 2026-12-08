@@ -241,7 +241,7 @@ const letter = computed<Variants>(() =>
       <h2 class="font-lazy font-bold text-black">
         30th April - 3rd May 2027
       </h2>
-      <p class="font-lazy my-4 text-2xl text-black/80">
+      <p class="font-lazy my-12 text-2xl text-black/80">
         More information coming soon. For now, check out last year's highlights...
       </p>
 
